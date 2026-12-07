@@ -1,0 +1,222 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Funil Principal: do produto ao fechamento</title><style>
+:root{--ink:#14213d;--mut:#5b6577;--bg:#f6f7fb;--card:#fff;--co:#f4a340;--az:#1b2f5e;--ln:#e3e6ee}
+@media(prefers-color-scheme:dark){:root{--ink:#eef1f8;--mut:#a6afc2;--bg:#0f1524;--card:#18203a;--co:#f4a340;--az:#9db4ff;--ln:#2b3556}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,Segoe UI,Roboto,sans-serif}
+header{padding:48px 20px 28px;max-width:1040px;margin:0 auto}header small{color:var(--mut);letter-spacing:.08em;text-transform:uppercase;font-size:12px}
+header h1{margin:6px 0 0;font-size:34px;line-height:1.15}
+nav{max-width:1040px;margin:0 auto;padding:0 20px 8px;display:flex;flex-wrap:wrap;gap:8px}
+nav a{font-size:13px;color:var(--ink);text-decoration:none;border:1px solid var(--ln);background:var(--card);border-radius:99px;padding:5px 12px}
+nav a.on{background:var(--co);border-color:var(--co);color:#14213d;font-weight:700}
+main{max-width:1040px;margin:0 auto;padding:0 20px 80px}
+section.parte{margin-top:34px}
+section.parte>h1{font-size:28px;border-left:6px solid var(--co);padding-left:12px;margin:48px 0 16px}
+h2{font-size:22px;margin:32px 0 10px;color:var(--az)}h3{font-size:17px;margin:22px 0 6px}
+p{margin:10px 0}ul,ol{padding-left:22px}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;margin:14px 0;background:var(--card);border-radius:10px;overflow:hidden;font-size:14.5px}
+th,td{border:1px solid var(--ln);padding:8px 10px;text-align:left;vertical-align:top}th{background:rgba(244,163,64,.18)}
+blockquote{margin:14px 0;padding:10px 16px;border-left:4px solid var(--co);background:var(--card);border-radius:0 10px 10px 0;color:var(--ink)}
+code{background:rgba(120,130,160,.18);padding:1px 6px;border-radius:5px;font-size:.92em}
+pre{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:14px;overflow:auto;font-size:13.5px;line-height:1.5}
+pre code{background:none;padding:0}
+.fila{display:flex;gap:14px;flex-wrap:wrap;margin:16px 0;align-items:flex-start}
+figure{margin:0;flex:1 1 240px;max-width:100%}figure img{width:100%;height:auto;border-radius:10px;border:1px solid var(--ln);cursor:zoom-in;display:block}
+figcaption{font-size:12.5px;color:var(--mut);margin-top:4px}
+hr{border:0;border-top:1px solid var(--ln);margin:26px 0}
+.z{position:fixed;inset:0;background:rgba(0,0,0,.85);display:flex;align-items:center;justify-content:center;z-index:9;overflow:auto;cursor:zoom-out}
+.z img{max-width:96vw;max-height:96vh}
+@media(max-width:600px){header h1{font-size:26px}}
+</style></head><body><header><small>Funil Principal · Vissia · versão 1 · 25/11/2026</small><h1>Funil Principal: do produto ao fechamento</h1></header><nav><a class="on" href="PLAYBOOK-GERAL.html">Geral</a><a class="" href="#fp-oferta">1 · Oferta irresistível</a><a class="" href="#fp-copy-pagina">2 · Copy da página</a><a class="" href="#fp-pagina">3 · A página</a><a class="" href="#fp-whatsapp">4 · Atendimento no WhatsApp</a><a class="" href="#fp-call">5 · Call de vendas</a><a class="" href="#fp-criativos">6 · Criativos</a></nav><main><section class="parte"><h1>Funil Principal: do produto ao fechamento</h1>
+<p>O funil que o Paulo usa para vender serviço, produto, consultoria e mentoria (dele e de clientes). Método do mentor, ainda válido. Cada etapa é uma skill separada, com seu playbook, seus prints e seus modelos. Esta página é o geral: mostra como as partes se encaixam.</p>
+<h2>O funil em uma linha</h2>
+<p><b>Anúncio → página longa → botão → pop-up (nome, telefone, e-mail) → WhatsApp (ou call) → fechamento → pós-venda.</b></p>
+<p>A página faz o trabalho de convencer. O WhatsApp (ou a call) é o lugar de <b>fechar e tirar dúvida</b>, não de vender do zero.</p>
+<p>Todo projeto é pensado na jornada completa: <b>atração → funis → comercial → venda → recompra/upsell → indicação.</b> Ao começar, perguntar onde isso se encaixa.</p>
+<h2>As etapas e as skills</h2>
+<table><tr><th>#</th><th>Etapa</th><th>Skill</th><th>Entrada</th><th>Saída</th></tr><tr><td>1</td><td>Oferta irresistível</td><td><code>fp-oferta</code></td><td>ideia, produto ou cliente</td><td>ficha da oferta aprovada</td></tr><tr><td>2</td><td>Copy da página de vendas</td><td><code>fp-copy-pagina</code></td><td>ficha da oferta</td><td>esqueleto e copy dos 14 blocos</td></tr><tr><td>3</td><td>Página</td><td><code>fp-pagina</code></td><td>copy + identidade</td><td><code>index.html</code> com pop-up</td></tr><tr><td>4</td><td>Atendimento no WhatsApp</td><td><code>fp-whatsapp</code></td><td>ficha e copy</td><td>mensagens, follow-up e objeções (ou prompt do agente)</td></tr><tr><td>5</td><td>Call de vendas</td><td><code>fp-call</code></td><td>ficha da oferta</td><td>roteiro Spin Selling</td></tr><tr><td>6</td><td>Criativos</td><td><code>fp-criativos</code></td><td>ficha e primeira dobra</td><td>lote de criativos e controle</td></tr></table>
+<p>A <code>fp-do-zero</code> é o acionador: pergunta onde o Paulo está, chama a skill certa na ordem e atualiza o <code>ESTADO.md</code>. Ela não faz o trabalho das outras.</p>
+<p><b>Quando usar cada uma sozinha:</b> cada skill funciona isolada. Se o Paulo só precisa dos scripts de WhatsApp de uma oferta que já existe, vai direto na <code>fp-whatsapp</code>.</p>
+<h2>Pastas</h2>
+<pre><code>funil-principal/
+  fp-do-zero/       acionador, na ordem, com ESTADO.md
+  geral/            esta visão geral (PLAYBOOK-GERAL.html)
+  fp-oferta/        SKILL.md · playbook/1-OFERTA.md+html · modelos/ficha-oferta.md
+  fp-copy-pagina/   SKILL.md · playbook/2-COPY.md+html · modelos/esqueleto-copy.md
+  fp-pagina/        SKILL.md · playbook/3-PAGINA.md+html
+  fp-whatsapp/      SKILL.md · playbook/4-WHATSAPP.md+html · modelos/mensagens.md
+  fp-call/          SKILL.md · playbook/5-CALL.md+html · modelos/roteiro-call.md
+  fp-criativos/     SKILL.md · playbook/6-CRIATIVOS.md+html · modelos/lote-criativos.md
+  gerar_html.py     refaz todos os HTML a partir dos .md</code></pre>
+<h2>Regras do funil inteiro</h2>
+<ul><li><b>Prova real sempre.</b> Nunca inventar depoimento, número, resultado ou autoridade.</li><li><b>Escassez e preço só com motivo verdadeiro.</b> Mentir na oferta perde o resto da escada de valor.</li><li><b>Material de terceiro:</b> só estrutura e método, nunca frases, números ou nome de método.</li><li><b>Esqueleto antes de texto.</b> Checkpoint de aprovação do Paulo em cada etapa.</li><li><b>Identidade do cliente antes de qualquer entrega visual</b> (<code>/identidade</code>).</li><li><b>Compliance</b> em promessa de renda ou saúde (<code>compliance-checker</code>).</li><li><b>Sem travessão</b> na copy. Português do Brasil.</li><li>Cada produto tem pasta própria com <code>ESTADO.md</code> (pronto, falta, depende de quem). Nada na raiz do Vissia.</li></ul>
+<h2>Como evoluir</h2>
+<ul><li>Corrigiu algo duas vezes? Registrar no playbook da etapa.</li><li>Página ou oferta nova estudada: printar e acrescentar ao playbook (<code>3-PAGINA.md</code> ou <code>6-CRIATIVOS.md</code>) e rodar o gerador.</li><li>Toda página que a Vissia fizer entra no <code>INDICE.md</code> de padrões de sites e páginas.</li></ul></section>
+<section class="parte" id="fp-oferta"><h1>1 · Oferta irresistível</h1>
+<p>Primeira etapa do funil: antes de copy, página ou anúncio, a oferta tem que estar fechada. Serve para serviço, produto, consultoria ou mentoria. Método do mentor do Paulo, em palavras nossas (exemplos de terceiros são só ilustração).</p>
+<h2>A ideia central</h2>
+<p>A oferta precisa parecer: <b>baixo risco, baixo esforço e recompensa muito alta</b>. Se isso é verdade, a pessoa só precisa enxergar. Não é para mentir: é para mostrar com clareza o que já é verdade.</p>
+<h2>1. Promessa clara e específica</h2>
+<ul><li>Quanto mais específica, mais fácil a pessoa se ver no resultado.</li><li>Fala da <b>transformação</b>, não da lista de entregáveis. "3x por semana, WhatsApp, check-in" é característica. "Em 90 dias, 8 kg a menos e energia para brincar com os filhos" é transformação.</li><li>Construída em cima de pesquisa de mercado e persona (ver <code>frameworks/framework-oferta-narrativa.md</code> e a skill <code>/nucleo-oferta</code>).</li></ul>
+<h2>2. Fórmula da promessa</h2>
+<blockquote>Eu ajudo <b>[perfil específico]</b> a <b>[resultado]</b> em <b>[prazo]</b> através de <b>[mecanismo próprio]</b>, <b>sem [objeção 1], sem [objeção 2], sem [objeção 3]</b>.</blockquote>
+<p>Listar todas as objeções (tempo, dinheiro, esforço, mudar rotina, aparecer) e tirar cada uma com "sem que você precise...".</p>
+<p>Exemplos reais de promessa (estrutura, não copiar):</p>
+<table><tr><th>Oferta</th><th>Promessa</th></tr><tr><td>Tráfego para iniciantes</td><td>Criar a primeira campanha em 47 minutos</td></tr></table>
+<h2>3. Future pacing</h2>
+<p>A oferta faz a pessoa imaginar a vida depois: cenas concretas do dia a dia dela. Não é "emagrecer", é a cena que ela quer viver. Vai ficar escrito numa seção própria da página (ver <code>2-COPY.md</code>, bloco 12).</p>
+<h2>4. Crível para o público</h2>
+<ul><li>Promessa boa nunca é boa para todo mundo. É boa para o público-alvo e <b>crível para o nível de consciência dele</b>.</li><li>Prometer "R$ 100 mil em 15 minutos" para quem ganha R$ 3 mil de CLT soa golpe. Para quem já é do mercado, é óbvio e não serve. Ajustar ao nível de quem escuta.</li></ul>
+<h2>5. Mecanismo único (M.U.V.)</h2>
+<p>O "como" próprio, com nome, que só aquele produto tem. Teste: se a pessoa digitar no Google, não acha. Pode ser sigla (A.F.I.C., VTO, OPEN). Ver <code>frameworks/framework-mecanismo-unico.md</code>.</p>
+<h2>6. Os 3 tipos de prova</h2>
+<ol><li><b>Autoridade (prova própria):</b> você vive e já fez aquilo que entrega. Quem está começando usa os próprios resultados.</li><li><b>Técnica:</b> dados, estudos e números do mercado que sustentam a decisão (nos exemplos, matérias de portal mostrando demanda).</li><li><b>Social:</b> resultado de clientes e alunos. Como os dois restaurantes: o cheio parece melhor.</li></ol>
+<ul><li>Seguidor não é o que mais vale: experiência e resultado pesam mais.</li><li>Depoimento de pessoa <b>parecida</b> com o avatar. Melhor ainda: de alguém <b>improvável</b> de ter conseguido.</li><li><b>Sem prova de cliente:</b> prova própria, prova técnica, demonstração do trabalho. <b>Nunca inventar</b> depoimento, número ou resultado.</li></ul>
+<h2>7. Por que agora (urgência real)</h2>
+<p>A pessoa já entendeu que é para ela, que cabe no bolso e que você é a pessoa certa. Falta o motivo de decidir hoje:</p>
+<ul><li>preço ou condição pode subir (se for verdade);</li><li>adiar custa mais lá na frente (dado de mercado);</li><li>vagas limitadas por motivo real (suporte ao vivo, turma pequena);</li><li>bônus com prazo.</li></ul>
+<p><b>Nunca mentir na oferta.</b> Dá para vender uma vez, mas perde o resto da escada de valor (LTV).</p>
+<h2>8. Emoções e inimigo comum</h2>
+<ul><li><b>Medo:</b> vergonha, frustração, insegurança, humilhação.</li><li><b>Desejo:</b> orgulho, raiva, vaidade, luxúria.</li><li><b>Inimigo comum:</b> "a culpa não é dela". Tira a culpa da pessoa e aponta um culpado externo (método errado, informação que ensinaram).</li></ul>
+<h2>9. Os 5 níveis de consciência</h2>
+<ol><li>Inconsciente</li><li>Ciente do problema</li><li>Ciente da solução</li><li>Ciente do produto</li><li>Ciente da oferta</li></ol>
+<p>A mesma oferta pede abertura diferente em cada nível. Nos anúncios (ver <code>6-CRIATIVOS.md</code>): 2 criativos por nível, teste dinâmico e foco no nível que responde.</p>
+<h2>10. Briefing do produto (perguntas que precisam estar respondidas)</h2>
+<ol><li>Nome do produto ou serviço.</li><li>Sobre o que é (o método).</li><li>Sites de referência com que se identifica.</li><li>Os 3 maiores concorrentes.</li><li>A solução <b>única</b> (o que ninguém mais apresenta): é o mecanismo.</li><li>Pontos de transformação durante a entrega.</li><li>Problemas que resolve.</li><li>Quanto tempo leva para o primeiro resultado.</li><li>Bônus (acompanhamento, suporte no WhatsApp, consultoria, material) e por que importam.</li><li>O que a pessoa vai aprender ou receber.</li><li>Depoimentos (vídeo ou texto, com foto e rede social).</li><li>Etapas, aulas ou módulos, cada um com o benefício.</li><li>Quantas pessoas já ajudou e como estão hoje.</li><li>Quantas pessoas impacta por mês (redes, treinamentos).</li><li>História do produto: como e por que nasceu e que resultado gerou.</li><li>História do autor, focando nos resultados.</li></ol>
+<p>Para serviço: aulas viram etapas do trabalho, alunos viram clientes, "aprender" vira "receber".</p>
+<h2>11. Onde isso se encaixa na jornada</h2>
+<p>Todo produto da Vissia nasce como uma peça da jornada: <b>atração → funil → comercial → venda → recompra/upsell → indicação</b>. Ao fechar a oferta, registrar qual é o próximo produto (upsell) e o que gera indicação.</p>
+<h2>Checklist de fechamento</h2>
+<ul><li>[ ] Promessa com perfil, resultado, prazo e "sem [objeções]"</li><li>[ ] Transformação, não só lista de entregáveis</li><li>[ ] Crível para o nível do público</li><li>[ ] Baixo risco (garantia), baixo esforço e recompensa alta e clara</li><li>[ ] Mecanismo com nome</li><li>[ ] Pelo menos uma prova de cada tipo possível</li><li>[ ] Bônus com valor percebido, cada um com preço</li><li>[ ] Preço, âncora e motivo real para decidir agora</li><li>[ ] Onde se encaixa na jornada (próximo produto)</li></ul></section>
+<section class="parte" id="fp-copy-pagina"><h1>2 · Copy da página de vendas</h1>
+<p>Os 14 blocos da carta de vendas, na ordem. Cada bloco responde uma pergunta da pessoa. A página convence; o botão leva ao pop-up (nome, telefone, e-mail) e depois ao WhatsApp, onde se fecha.</p>
+<h2>Os 14 blocos</h2>
+<table><tr><th>#</th><th>Bloco</th><th>A pessoa pergunta</th><th>O que entra</th></tr><tr><td>1</td><td><b>Promessa</b></td><td>O que eu ganho?</td><td>Resultado específico, prazo, para quem, sem o problema que ela teme. Primeira dobra</td></tr><tr><td>2</td><td><b>Vídeo de vendas</b></td><td>Posso ouvir em vez de ler?</td><td>Vídeo curto abaixo da promessa, com botão logo abaixo. Opcional na v1</td></tr><tr><td>3</td><td><b>Mecanismo único (M.U.V.)</b></td><td>Como funciona?</td><td>O "como" próprio com nome, que explica por que funciona agora</td></tr><tr><td>4</td><td><b>Pra quem serve?</b></td><td>É para mim?</td><td>Perfil claro. "Dar nome aos bois". Também seção <b>para quem NÃO é</b></td></tr><tr><td>5</td><td><b>Depoimentos</b></td><td>Funciona para gente como eu?</td><td>Prints, vídeos, casos de clientes parecidos. Com texto explicando cada caso</td></tr><tr><td>6</td><td><b>História do produto</b></td><td>Por que existe?</td><td>Curta: como e por que nasceu, quantos impactou</td></tr><tr><td>7</td><td><b>O que vai aprender/receber</b></td><td>O que eu recebo?</td><td>Etapas ou módulos em caixas, com o benefício de cada um</td></tr><tr><td>8</td><td><b>Exemplo das aulas / do trabalho</b></td><td>Posso ver antes?</td><td>Aula aberta, exemplo de entrega, antes e depois, eventos já feitos</td></tr><tr><td>9</td><td><b>Garantia</b></td><td>E se eu me arrepender?</td><td>Tira a última objeção. Em serviço: cancelamento ou reembolso</td></tr><tr><td>10</td><td><b>História do autor</b></td><td>Por que confiar em você?</td><td>Trajetória, resultado próprio, equipe por trás</td></tr><tr><td>11</td><td><b>Bônus</b></td><td>O que mais ganho?</td><td>Cada bônus com valor percebido e preço. "Saem de graça" ancora o preço</td></tr><tr><td>12</td><td><b>Future pacing</b></td><td>Como vai ser minha vida depois?</td><td>Seção própria com cena concreta do dia a dia dela</td></tr><tr><td>13</td><td><b>Chamada para ação</b></td><td>Por que agora?</td><td>Urgência + escassez + motivo real do preço. Contador</td></tr><tr><td>14</td><td><b>Dicas finais</b></td><td>(saídas e detalhes)</td><td>Ver abaixo</td></tr></table>
+<h2>Bloco 14: dicas finais</h2>
+<ul><li><b>3 saídas para o cliente:</b> comprar (botão), tirar dúvida (WhatsApp) ou deixar o contato. Ninguém sai da página sem uma porta aberta. O texto de fechamento pode apresentar as 3 opções: ignorar e seguir como está, tentar sozinho, ou entrar hoje com apoio.</li><li><b>Com preço x sem preço:</b> testar mostrar o preço na página ou só levar ao WhatsApp para falar de valor. Anotar qual converte mais.</li><li><b>Velocidade da página:</b> lenta perde lead de anúncio.</li><li><b>Atendimento no WhatsApp:</b> responder rápido, boas-vindas pronta e áudio (ver <code>4-WHATSAPP.md</code>).</li></ul>
+<h2>Como cada bloco é escrito</h2>
+<p><b>1. Promessa.</b> Fórmula: eu ajudo [perfil] a [resultado] em [prazo], sem [objeções]. Uma subfrase com a credencial. Botão visível sem rolar.</p>
+<p><b>3. M.U.V.</b> Em 3 a 4 passos ou letras da sigla. Cada passo com 1 linha de benefício. Mostrar como cards.</p>
+<p><b>5. Depoimentos.</b> Sempre real. Para cada vídeo ou print, 1 a 2 frases dizendo quem é e o que mudou. Sem depoimento: prova própria (o expert vive aquilo), prova técnica (dado de mercado com fonte) ou demonstração. Nunca inventar.</p>
+<p><b>11. Bônus.</b> Formato do mentor: caixa por bônus, com o que é, a objeção que mata, "valor de mercado: R$ X" e "aluno não paga nada". Bônus de ação rápida (ex.: mentoria grátis se entrar hoje) pode abrir a página numa faixa.</p>
+<p><b>12. Future pacing.</b> Convite a respirar e imaginar. Cenas: o que ela faz na segunda-feira de manhã depois do resultado; quem ela consegue ajudar; o que deixa de temer. Na linguagem dela.</p>
+<p><b>13. Chamada.</b> Três motivos reais para decidir agora. Justificar por que o preço está abaixo do que a copy disse que vale (ex.: turma pequena, objetivo de ajudar mais gente). Contador só se o prazo for real.</p>
+<h2>Padrões vistos nas páginas reais</h2>
+<ul><li>Botão de WhatsApp repetido a cada bloco de persuasão, com microtexto "clique e fale comigo no WhatsApp".</li><li>Prints de conversa de venda real dentro da página, mostrando que o lead chega pelo WhatsApp e fecha.</li><li>Faixa de bônus no topo, preço riscado no meio, justificativa do preço perto do fim.</li><li>Texto de apoio ao lado de cada prova, nunca prova solta.</li><li>Fechamento com as 3 saídas.</li><li>Ensinar um conceito antes de vender (ex.: dois produtos quase iguais, um 7x mais caro, e a copy explica a diferença) e só depois a oferta.</li></ul>
+<h2>Adaptação por tipo de venda (a validar)</h2>
+<ul><li><b>Serviço (agência, consultoria, projeto):</b> "o que vai aprender" vira "o que vamos fazer"; exemplo de aula vira exemplo de entrega; depoimento vira caso e resultado.</li><li><b>Mentoria:</b> mais peso em autor, mecanismo e future pacing; entra o formato (encontros, suporte).</li><li><b>Produto/infoproduto:</b> a estrutura vale como está.</li><li><b>Evento ou serviço presencial</b> : vídeo com dor, transformação, depoimentos, garantia, bônus presente, escassez e CTA "me responda no WhatsApp para marcar uma visita"; fotos dos eventos já feitos como prova.</li></ul>
+<h2>A promessa de cada seção</h2>
+<p>Toda faixa abre com um título que <b>promete algo ou responde uma pergunta</b>, e o texto embaixo só sustenta essa linha. Antes de escrever, definir a promessa da seção em uma frase.</p>
+<table><tr><th>Tipo de promessa de seção</th><th>Formato</th><th>Exemplo (para entender o tipo)</th></tr><tr><td>Resultado</td><td>"[Quem] [resultado] em [prazo]"</td><td>"Pessoas comuns construindo um negócio e lucrando de 2 a 11 mil por mês"</td></tr><tr><td>Descoberta</td><td>"O que [os melhores] fazem e [a maioria] não sabe"</td><td>"O fenômeno por trás das crianças que aprendem a ler em 4 semanas"</td></tr><tr><td>Alívio</td><td>"Volte a [coisa boa que perdeu]"</td><td>"Volte a ter noites de sono tranquilas"</td></tr><tr><td>Identificação</td><td>"Ideal para quem [dor exata]"</td><td>"Ideal para as mães que estão exaustas porque o bebê não dorme"</td></tr><tr><td>Quebra de objeção</td><td>"Mesmo que [objeção]"</td><td>"Mesmo que tenha pouco tempo / esteja sem direção / não tenha experiência"</td></tr><tr><td>Prova</td><td>"Veja o que [gente como você] conseguiu"</td><td>"O que dizem as mães que já fizeram o curso"</td></tr><tr><td>Autoridade</td><td>número grande + o que ele prova</td><td>"+ de 40.000 mães atendidas", "+ de 60 horas juntinho comigo"</td></tr><tr><td>Diferença</td><td>"Não é X, é Y" (comparativo)</td><td>"Método tradicional x nosso método"</td></tr><tr><td>Valor</td><td>"Você recebe [soma] e paga [pouco]"</td><td>"Total R$ 998, você pagará R$ 0" (bônus)</td></tr><tr><td>Risco zero</td><td>"Se não [resultado] em [prazo], devolvo"</td><td>"Se o sono não melhorar em 7 dias, devolvemos 100%"</td></tr><tr><td>Urgência com motivo</td><td>"Por que agora" + fato real</td><td>"A última turma abriu há mais de 6 meses"</td></tr><tr><td>Decisão</td><td>"Você tem 3 caminhos"</td><td>"Não fazer nada / pesquisar sozinha / deixar o trabalho pesado para mim"</td></tr></table>
+<h3>A ordem que se repete</h3>
+<ol><li><b>Promessa de resultado</b> (+ para quem, prazo, "mesmo que") com vídeo e botão.</li><li><b>Tira medos de compra já no topo</b> (garantia, acesso imediato, suporte).</li><li><b>Prova</b> (depoimento, print de resultado, número, mídia, dado de mercado): vem <b>antes de explicar o método</b> ou logo depois do "para quem é".</li><li><b>Identificação</b>: "ideal para quem..." com dores exatas e, se couber, "pra quem não é".</li><li><b>Mecanismo com nome</b>: sigla, pilares ou passos próprios. Sempre acompanhado de por que funciona (lógica simples) e de um comparativo quando existe (tradicional x método).</li><li><b>"Mesmo que..."</b> matando 3 objeções (tempo, direção, experiência).</li><li><b>O que a pessoa recebe</b>: módulos/entregas, cada um com o que ela saberá fazer no fim.</li><li><b>Amostra</b> (aula aberta, mockup do material, prints do portal).</li><li><b>Quem ensina</b> (história, credencial) e <b>autoridade em número</b>.</li><li><b>Bônus</b>, cada um com valor de mercado riscado.</li><li><b>Empilhar valor</b>: lista com todos os preços, total, "você paga R$ X". Antes do preço, uma seção que <b>quebra o "deve ser caro"</b>.</li><li><b>Preço</b> com motivo ("quero que o máximo de pessoas tenha acesso").</li><li><b>Escassez com motivo real</b> ("a última turma abriu há 6 meses", "oferta pode voltar ao valor original").</li><li><b>Garantia</b>: 7 dias (a mais comum), 30 dias ou dupla.</li><li><b>Future pacing</b> ("Imagine-se...", "Volte a ter noites tranquilas").</li><li><b>FAQ</b> matando as últimas objeções práticas.</li><li><b>Fechamento em decisão</b>: 3 opções ou última oportunidade, e botão.</li></ol>
+<p>Botão aparece <b>depois de cada bloco de persuasão</b>, com texto que muda (ex.: "Quero noites tranquilas", "Quero acessar o curso agora", "Quero optar pelo curso").</p>
+<h3>4. O que estas páginas ensinam de novo em relação aos 14 blocos do mentor</h3>
+<ul><li><b>O 5 (depoimentos) sobe</b>: em várias páginas a prova entra antes do mecanismo. Não é regra fixa, mas o topo precisa de pelo menos uma prova rápida.</li><li><b>Falta no esqueleto de 14 blocos</b>: "Mesmo que...", "Pra quem NÃO é", comparativo tradicional x método, "quebra do valor alto" antes do preço, empilhar valor com total e "você paga", garantia dupla, 3 opções, dado de mercado, "mídia", selos de garantia no topo.</li><li><b>Gancho de topo mais usado</b>: descoberta ou resultado com número (4 semanas, 2 a 11 mil, 40 mil famílias).</li><li><b>Voz</b>: primeira pessoa de quem ensina nas seções de história, preço e fechamento ("eu negociei os bônus", "quero que seja acessado pelo máximo de pessoas").</li><li><b>Preço</b>: sempre de-por com 12x, e o "por que está barato" explicado pela missão do autor, nunca por desespero.</li></ul>
+<h3>5. Cuidados</h3>
+<ul><li><b>Promessa de ganho</b> ("2 a 11 mil por mês", "R$ 15 em R$ 160", "R$ 41.903") só com prova real do cliente e aviso legal. Rodar <code>compliance-checker</code>.</li><li><b>Escassez e garantia</b> só se forem verdadeiras e cumpridas (garantia dupla com pagamento extra é decisão de negócio, não copiar sem o cliente decidir).</li><li><b>Dado de mercado, estudo e matéria</b> só com fonte real.</li><li><b>Nunca copiar frase.</b> Copiar a função da seção.</li></ul>
+<h2>Cuidados</h2>
+<ul><li>Promessa de renda ("a profissão mais bem paga", "converte 60%") só com prova real. Rodar <code>compliance-checker</code>.</li><li>Copiar só estrutura e jeito de comunicar. Nunca as frases.</li><li>Nunca palavra sozinha na última linha de um texto (desktop e celular).</li><li>Sem travessão.</li></ul></section>
+<section class="parte" id="fp-pagina"><h1>3 · A página (estrutura e design)</h1>
+<p>A página longa do funil principal: educa, convence e termina em botão que abre um pop-up (nome, telefone, e-mail) e leva ao WhatsApp (ou a uma agenda de call). Esta parte é só visual e construção. O texto vem da <code>2-COPY.md</code>.</p>
+<p><b>De modelo de referência se tira só estrutura e design, nunca cor, fonte, frase ou número.</b> A cor vem da identidade do cliente.</p>
+<h2>1. Ordem dos blocos na tela</h2>
+<p>Faixas alternando claro e escuro dão ritmo. Cada faixa tem um propósito e termina em botão.</p>
+<ol><li>Primeira dobra: promessa + vídeo (ou foto do expert) + botão, tudo sem rolar.</li><li>Prova e contexto (dado de mercado, resultado).</li><li>Mecanismo em cards.</li><li>Para quem serve (lista com check).</li><li>Depoimentos em vídeo, cada um com texto de apoio.</li><li>Conteúdo: o que recebe, módulos ou etapas.</li><li>Bônus em caixas com valor.</li><li>Garantia com selo.</li><li>Autor.</li><li>Future pacing.</li><li>Chamada final com as 3 saídas.</li><li>Rodapé e botão flutuante de WhatsApp.</li></ol>
+<h2>2. O pop-up</h2>
+<p>O botão não leva direto ao checkout: abre um pop-up curto, que captura o contato antes do WhatsApp (ou da call).</p>
+<p>Especificação:</p>
+<ul><li>Título com o nome do produto: "Quero mais informações sobre [produto]".</li><li>Uma frase: "Preencha o formulário abaixo que em breve entrarei em contato com você".</li><li>3 campos: Nome, E-mail, DDD + WhatsApp.</li><li>Botão com a ação exata ("Quero agendar uma chamada de vídeo" ou "Quero finalizar minha inscrição").</li><li>Após enviar: salvar o contato (GHL via webhook, quando houver) e abrir o WhatsApp com a <b>mensagem pronta</b> da oferta.</li><li>Formulário em popup por etapas é o padrão da Vissia (um campo por vez, quando fizer sentido).</li><li>Pixel e eventos: conversão só no lead real (ver regras de tracking).</li></ul>
+<h2>O que as páginas que vendem têm em comum</h2>
+<p>Sem menu; vídeo e botão na primeira dobra; prova logo depois (vídeos e prints reais); mecanismo com nome em cartões; "para quem é" e "mesmo que"; número de autoridade grande; bônus como presente; escassez com motivo real; garantia com selo; perguntas em acordeão; botão repetido a cada faixa; faixas alternando o fundo.</p>
+<h2>3. Construção</h2>
+<ul><li><b>Antes de criar:</b> ler <code>4-conhecimento/referencias-design/padroes-sites-e-paginas/INDICE.md</code> e abrir <b>todas</b> as referências, seção por seção.</li><li><b>Ativar <code>/frontend-design</code></b> (padrão em toda página ou site). Estrutura e regras de página de expert: skill <code>/pagina-expert</code> (container 1140 px dentro de 1920, primeira dobra completa até o botão, headline de no máximo 3 linhas, botão profissional com efeito, hero em duas versões desktop e mobile).</li><li><b>Identidade primeiro:</b> sem guia de identidade do cliente, chamar <code>/identidade</code>. Cor, fonte e tom vêm dele.</li><li><b>Página fiel à referência:</b> quando o Paulo pedir réplica, copiar o design exato e comparar lado a lado antes de mostrar.</li><li><b>Imagens de pessoas:</b> <code>/foto-ia</code>. Mockups: prompts de imagem.</li><li><b>Verificação:</b> print em 1920x960, 1366x680 e 500x800 antes de dizer que está pronta. Sem rolagem lateral no celular. Nunca palavra sozinha na última linha.</li><li><b>Todo site e página que a Vissia fizer entra no <code>INDICE.md</code></b> ao terminar (inventário, prints, ESTRUTURA.md).</li></ul>
+<h2>Checklist de design</h2>
+<ul><li>[ ] Primeira dobra com promessa, imagem e botão sem rolar (desktop e celular)</li><li>[ ] Faixas alternando, cada uma com um botão</li><li>[ ] Prova perto de cada afirmação</li><li>[ ] Pop-up testado: campos, envio, abertura do WhatsApp com a mensagem</li><li>[ ] Botão flutuante de WhatsApp</li><li>[ ] Carrega rápido no celular (imagens leves)</li><li>[ ] Cores e fontes só da identidade do cliente</li></ul></section>
+<section class="parte" id="fp-whatsapp"><h1>4 · Atendimento no WhatsApp</h1>
+<p>O WhatsApp é o lugar de <b>fechar e tirar dúvida</b>, não de vender do zero. A página já convenceu.</p>
+<h2>O funil em uma linha</h2>
+<p>Anúncio → página longa → botão → pop-up (nome, telefone, e-mail) → WhatsApp com mensagem pronta → atendimento fecha → link de checkout (ou agenda de call).</p>
+<p>O pop-up captura o contato antes do WhatsApp: mesmo quem não manda mensagem fica na base para follow-up.</p>
+<h2>O nível do lead</h2>
+<p>É um lead <b>já aquecido pela página</b>: chega dizendo "quero realizar minha inscrição". Não chega frio. A conversa é para fechar e responder dúvida.</p>
+<h2>Passo a passo observado</h2>
+<h3>1. Mensagem pronta do lead</h3>
+<p>"Olá, quero realizar minha inscrição no curso X." (vem do botão; já dá a intenção).</p>
+<h3>2. Resposta automática de boas-vindas</h3>
+<p>Ordem da mensagem:</p>
+<ul><li>"Seja bem-vindo!"</li><li>Chamada com emoji de alerta: "quer ser um dos alunos da nova turma do [produto]?"</li><li>Benefício em uma linha: "Curso completo + suporte para dúvidas"</li><li>"QUER SABER O PREÇO?" com setinhas para o link da página</li><li>Link + "CLIQUE AQUI PARA SE INSCREVER"</li><li>Porta aberta: "Caso queira tirar alguma dúvida, me manda um áudio"</li><li><b>Áudio do especialista</b>, com voz e rosto na foto do áudio.</li></ul>
+<h3>3. Follow-up no dia seguinte</h3>
+<p>Pergunta aberta e leve, sem pressão: "O que achou do curso? Conseguiu dar uma olhada no site?"</p>
+<h3>4. Escassez real e link</h3>
+<p>O lead pergunta até quando tem inscrição. Resposta:</p>
+<ul><li>Bônus que são entregues ao vivo (consultoria, plantão de dúvidas).</li><li>Por isso as turmas não podem ser grandes.</li><li>Prazo estimado, honesto: "abrimos na sexta, pelo número de inscrições deve encerrar até quarta ou no máximo no fim de semana."</li><li>Lead decide ("vou entrar hoje"). Atendente manda o link: "Esse é o link para inscrição."</li></ul>
+<h3>5. Objeção de comparação</h3>
+<p>"Esse é um dos mais completos? Vi também o curso extensivo de 40 horas." Resposta <b>por áudio</b> (personal, rápida), explicando a diferença.</p>
+<h3>6. Follow-up depois da dúvida</h3>
+<p>Pergunta que faz a pessoa dizer, com as próprias palavras, por que compra: "O que você mais gostou nesse curso? Acredita que ele possa lhe ajudar?"</p>
+<h3>7. Fechamento</h3>
+<p>Lead: "Estou fazendo a inscrição." Atendente: "Eu que agradeço. Parabéns pela sua decisão 👏👏. Me mantenho à disposição para quaisquer dúvidas."</p>
+<p>Depois do pagamento começa a escada de valor: boas-vindas ao produto, upsell, recompra e pedido de indicação.</p>
+<h2>O que levar como método</h2>
+<ul><li><b>Mensagem pronta no botão</b> diz a intenção e cria o gancho.</li><li><b>Boas-vindas automática curta</b>, com um caminho só: link ou áudio.</li><li><b>Áudio do especialista</b> humaniza e responde objeção rápido.</li><li><b>Follow-up com pergunta aberta</b>, sem pressão.</li><li><b>Escassez só com motivo verdadeiro</b> (turma pequena porque tem suporte ao vivo).</li><li><b>Comparação com concorrente ou versão maior do produto:</b> explicar a diferença e voltar ao que ajuda a pessoa.</li><li><b>Fechar com o link e parabenizar a decisão.</b></li></ul>
+<h2>Agente de IA no GHL</h2>
+<p>Se o atendimento for agente de IA no GHL (conversation AI):</p>
+<ul><li>Seguir <code>4-conhecimento/frameworks/framework-ia-conversation.md</code> e <code>framework-agentes-ghl-por-funil.md</code>.</li><li><b>A IA nunca inventa informação</b> (preço, prazo, vaga, bônus). Só usa o que está no prompt.</li><li>Corrigir prompt banindo a frase que falha, e entregar o prompt inteiro refeito, nunca só o trecho.</li><li>Botão ou resposta rápida quando a escolha é fechada; IA quando o texto é livre.</li><li>Passar para humano em objeção de preço, pedido de desconto e dúvida fora do script.</li></ul>
+<h2>Método de conversa</h2>
+<p>Para estratégia de conversa (atenção, conversa, venda) ver <code>4-conhecimento/cursos-e-sistemas/vendas-whatsapp/</code> (método ACV e vibe selling).</p>
+<h2>Checklist</h2>
+<ul><li>[ ] Mensagem pronta do botão definida e testada</li><li>[ ] Boas-vindas automática com link da página e áudio</li><li>[ ] Follow-up do dia 1, 2 e 3 escritos</li><li>[ ] Resposta para cada objeção comum</li><li>[ ] Prazo de escassez verdadeiro</li><li>[ ] Mensagem de fechamento e passo seguinte (acesso, upsell, indicação)</li></ul></section>
+<section class="parte" id="fp-call"><h1>5 · Call de vendas (Spin Selling)</h1>
+<p>Roteiro de uma sessão estratégica para fechar serviço, consultoria ou mentoria. Entra quando o funil termina em <b>call</b> (ex.: "agendar uma chamada de vídeo") em vez de checkout direto. O closer conduz e a pessoa sai com algo concreto: diagnóstico ou plano de ação.</p>
+<blockquote>Os valores citados (R$ 15.000 e R$ 10.000) são do exemplo do mentor, não da Vissia. O preço vem de <code>0-vissia/inteligencia/precificacao</code> e da ficha da oferta.</blockquote>
+<h2>Spin Selling em uma linha</h2>
+<p><b>S</b>ituação → <b>P</b>roblema → <b>I</b>mplicação → <b>N</b>ecessidade. Perguntar até a própria pessoa dizer o problema e o que quer. Só então apresentar.</p>
+<h2>Roteiro</h2>
+<h3>1. Abertura (enquadrar)</h3>
+<p>"Vou fazer algumas perguntas sobre o seu negócio. Se parecer que consigo te ajudar, explico meu trabalho e você decide se quer entrar. Tudo bem?"</p>
+<h3>2. Situação e problema</h3>
+<ul><li>O que motivou você a tirar um tempo para conversar hoje?</li><li>(Quando falar algo vago) O que você quer dizer com X? Pode dar um exemplo?</li><li>Conta sobre os produtos que vende. Quem é seu cliente ideal? Por que compram? Qual a principal reclamação?</li><li>Qual processo de vendas você usa hoje? Já usou outro? Já tentou lançamento?</li><li>Quantas vendas por dia hoje?</li></ul>
+<h3>3. Meta e motivo</h3>
+<ul><li>Quanto imagina crescer nos próximos 12 meses? Quanto espera ganhar?</li><li>Qual a motivação para bater essa meta?</li><li>Como seria sua vida ao bater essa meta mensal?</li></ul>
+<h3>4. Prova rápida</h3>
+<p>"Já ajudei especialista com situação parecida: [caso real]." Usar prints, notícias, artigos e depoimentos reais, se tiver.</p>
+<h3>5. Implicação (o custo de não mudar)</h3>
+<ul><li>Você quer chegar em X e hoje faz Y. O que impede de fazer sozinho?</li><li>Você faz X por mês. Por que não deixar como está? Esse faturamento está ruim?</li><li>E você quer de fato resolver isso?</li></ul>
+<h3>6. Necessidade e transição</h3>
+<p>"Tenho certeza de que o [serviço] pode ajudar. Quer que eu explique como funciona?"</p>
+<h3>7. Apresentação em passos</h3>
+<ul><li>Posicionamento: "Minha área é ajudar [A] a conseguir [B], sem que precisem [C]."</li><li>Fase 1: o que acontece depois que o contrato fecha.</li><li>Passo 2: entender o cliente em potencial para criar a oferta que conecta com dores e desejos.</li><li>Passo 3: história que cria conexão (do cliente ou do especialista).</li><li>Entrega: oferta personalizada e planilha de acompanhamento compartilhada.</li><li>"Você tem alguma dúvida?"</li></ul>
+<h3>8. Fechamento</h3>
+<ul><li>Contrato com todos os termos; o trabalho começa após a assinatura.</li><li>Apresentar o preço cheio. Explicar que quem decide rápido costuma ser o melhor parceiro. <b>Condição especial só se for real</b> e só para decisão na ligação.</li><li>Pergunta final: "Depois de tudo que você viu nesta ligação, pensando no faturamento que quer em 12 meses, esse valor faz sentido para você?"</li></ul>
+<h2>Antes da call</h2>
+<ul><li>O pop-up da página já trouxe nome, telefone e e-mail: usar isso para pular perguntas óbvias.</li><li>Ler o que o lead respondeu no WhatsApp (ver <code>4-WHATSAPP.md</code>).</li><li>Preparar 1 ou 2 casos reais parecidos (nunca inventar).</li><li>Ter a proposta e o contrato prontos.</li></ul>
+<h2>Depois da call</h2>
+<ul><li>Resumo por escrito em até 1 hora (o que foi conversado, plano, próximos passos).</li><li>Quem não fechou: follow-up em 24 h, 3 dias e 7 dias com uma pergunta, não com cobrança.</li><li>Registrar objeções novas no playbook.</li></ul>
+<h2>Etapa comercial na jornada Vissia</h2>
+<p>SDR (pessoa ou agente de conversação no GHL) agenda a call; closer conduz e entrega diagnóstico ou plano de ação. O gancho da reunião é sempre algo que o lead realmente recebe.</p>
+<h2>Checklist</h2>
+<ul><li>[ ] Roteiro adaptado à oferta (perguntas de situação e problema do nicho)</li><li>[ ] Casos reais prontos</li><li>[ ] Preço e condição verdadeiros</li><li>[ ] Proposta e contrato prontos</li><li>[ ] Follow-up pós-call definido</li></ul></section>
+<section class="parte" id="fp-criativos"><h1>6 · Criativos do funil</h1>
+<p>Os anúncios que levam para a página. Aqui ficam os padrões vistos nos materiais do mentor. Para produzir os criativos em si use as skills que já existem (listadas no fim).</p>
+<h2>Regra de ouro: benefício, não característica</h2>
+<p><b>10 passos para um criativo campeão:</b></p>
+<ol><li>Listar 10 características do produto.</li><li>Para cada uma, escrever o benefício que traz para a vida da pessoa.</li><li>O criativo é o benefício, não a característica. Ex. (do material): característica "cerdas macias" → benefício "menos gengivite" → criativo "Diminua a gengivite na 1ª escovação, clique em saiba mais".</li><li>Ninguém quer saber a característica, só o benefício.</li><li>Afiliado ou produto de outro: pegar material do produtor, mas se ele tem muitos afiliados, criar criativos novos por nível de consciência.</li></ol>
+<h2>Teste por nível de consciência</h2>
+<p>Os 5 níveis: inconsciente, ciente do problema, ciente da solução, ciente do produto, ciente da oferta.</p>
+<ul><li>Fazer <b>2 criativos por nível</b>.</li><li>Testar com criativo dinâmico (10 peças) e ver qual headline performa.</li><li>Focar no nível que responde.</li><li>Produto que já tem nível-alvo é mais fácil de acertar.</li></ul>
+<h2>Os 6 tipos de lead (para o texto do anúncio e a abertura da página)</h2>
+<p>História · Proclamação (declaração ousada) · Segredo · Problema e solução · Promessa · Oferta.</p>
+<h2>Padrão A: um criativo por serviço, mesma promessa guarda-chuva</h2>
+<p>Anúncios para vender o próprio serviço. Rosto do especialista com <b>prova na mão</b> (certificado/placa), uma frase de promessa, um CTA ("clique em saiba mais"), faixa de prova numérica.</p>
+<p>O que levar:</p>
+<ul><li><b>Um criativo por entregável</b> (copy para VSL, para página, mentoria) com a mesma promessa-guarda-chuva.</li><li><b>Prova segurada</b> (certificado, placa, resultado).</li><li>Um CTA só.</li><li>Faixa colorida com o número de prova real.</li></ul>
+<h2>Padrão B: a imagem repete a promessa da página</h2>
+<p>O que levar: a promessa do criativo é a mesma da primeira dobra da página (coerência anúncio-página); o texto fala em resultado e prazo; mesmo criativo com várias versões de texto para testar.</p>
+<h2>Padrão C: aula gratuita como isca</h2>
+<p>Um funil de entrada diferente: o anúncio oferece uma <b>aula gratuita</b>, a página entrega a aula e o convite para o grupo VIP, e a venda acontece depois.</p>
+<p>O que levar: o produto físico/visual como protagonista, "aula gratuita" no destaque, CTA "assista agora". Estrutura <b>aula ou diagnóstico gratuito → grupo ou lista → oferta</b>.</p>
+<h2>Padrão D: perfil que sustenta o anúncio (Instagram)</h2>
+<p>Quem clica no anúncio costuma olhar o perfil. O feed alterna conteúdo educativo, prova de mercado e rosto do especialista.</p>
+<h2>O que o criativo precisa cumprir</h2>
+<ul><li>Falar de um benefício específico, na linguagem do avatar.</li><li>Combinar com a primeira dobra da página (mesma promessa, mesmo visual).</li><li>Um CTA claro.</li><li>Prova real quando houver número.</li><li>Compliance: promessa de renda ou saúde pode reprovar o anúncio. Rodar <code>compliance-checker</code>.</li><li>Dados da Meta: mostrar CTR, CPC, CPL e ROAS lado a lado, os 3 melhores e 3 piores criativos, e recomendação (pausar, escalar ou testar variação).</li></ul>
+<h2>Skills que produzem o criativo</h2>
+<ul><li><code>ad-copy</code> (texto do anúncio Meta, UGC, ganchos).</li><li><code>/ganchos</code> (primeiros 3 segundos).</li><li><code>lt-criativos-imagem</code> e <code>lt-criativos-video</code> (padrões e controle de lotes já testados).</li><li><code>/video-ia</code>, <code>/foto-ia</code> (avatar, rosto, prompts de imagem).</li><li><code>/editar-criativo</code> (edição de vídeo).</li><li><code>Copy Anúncios Low Ticket</code> (agente) quando o funil for de low ticket.</li></ul></section></main><script>document.querySelectorAll('figure img').forEach(i=>i.onclick=()=>{const d=document.createElement('div');d.className='z';d.innerHTML='<img src="'+i.src+'">';d.onclick=()=>d.remove();document.body.appendChild(d)});</script></body></html>

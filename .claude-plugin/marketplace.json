@@ -1,0 +1,13 @@
+{
+  "name": "funil-principal",
+  "owner": {
+    "name": "Vissia"
+  },
+  "plugins": [
+    {
+      "name": "funil-principal",
+      "source": "./",
+      "description": "Funil principal de vendas: oferta, copy, página, WhatsApp, call e criativos."
+    }
+  ]
+}

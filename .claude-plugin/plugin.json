@@ -1,0 +1,14 @@
+{
+  "name": "funil-principal",
+  "version": "1.0.0",
+  "description": "Funil principal de vendas da Vissia (página longa que leva ao WhatsApp ou a uma call), em 6 etapas separadas: fp-oferta (oferta irresistível), fp-copy-pagina (copy dos 14 blocos), fp-pagina (página com pop-up), fp-whatsapp (atendimento e follow-up), fp-call (roteiro Spin Selling) e fp-criativos (lote de anúncios). fp-do-zero aciona as outras na ordem. Cada uma tem playbook visual com prints e modelos.",
+  "skills": [
+    "./fp-do-zero/",
+    "./fp-oferta/",
+    "./fp-copy-pagina/",
+    "./fp-pagina/",
+    "./fp-whatsapp/",
+    "./fp-call/",
+    "./fp-criativos/"
+  ]
+}
